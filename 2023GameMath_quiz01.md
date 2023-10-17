@@ -1,3 +1,5 @@
+[2023 게임수학 수업으로 돌아가기](https://github.com/dknife/2023GMath)
+
 # 수시고사 1
 
 학번 | 점수
